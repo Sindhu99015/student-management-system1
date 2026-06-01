@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Management System</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>STUDENT MANAGEMENT SYSTEM</h1>
+</header>
+
+<div class="container">
+
+<!-- LEFT PANEL -->
+
+<div class="form-section">
+
+<h2>Student Information</h2>
+
+<label>Student ID</label>
+<input type="text" id="studentId">
+
+<label>Student Name</label>
+<input type="text" id="studentName">
+
+<label>Date of Birth</label>
+<input type="date" id="dob">
+
+<label>Gender</label>
+<select id="gender">
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+
+<label>Email</label>
+<input type="email" id="email">
+
+<label>Phone Number</label>
+<input type="text" id="phone">
+
+<label>Father's Name</label>
+<input type="text" id="fatherName">
+
+<label>Mother's Name</label>
+<input type="text" id="motherName">
+
+<label>Address Line 1</label>
+<input type="text" id="address1">
+
+<label>Address Line 2</label>
+<input type="text" id="address2">
+
+<h3>Subject Marks</h3>
+
+<label>English</label>
+<input type="number" id="english">
+
+<label>Mathematics</label>
+<input type="number" id="maths">
+
+<label>Computer Science</label>
+<input type="number" id="cs">
+
+<label>Science</label>
+<input type="number" id="science">
+
+<label>Social Studies</label>
+<input type="number" id="social">
+
+<label>Photo</label>
+<input type="file" id="photo" accept="image/*">
+
+<div class="preview-box">
+<img id="preview">
+</div>
+
+<button onclick="addStudent()">Add New</button>
+<button onclick="clearForm()">Clear</button>
+
+</div>
+
+<!-- RIGHT PANEL -->
+
+<div class="table-section">
+
+<div class="search-bar">
+
+<h2>Student Records</h2>
+
+<input
+type="text"
+id="search"
+placeholder="Search Student"
+onkeyup="searchStudent()">
+
+</div>
+
+<table id="studentTable">
+
+<thead>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>DOB</th>
+<th>Gender</th>
+<th>Email</th>
+<th>Phone</th>
+<th>Father</th>
+<th>Mother</th>
+<th>Address</th>
+
+<th>English</th>
+<th>Maths</th>
+<th>CS</th>
+<th>Science</th>
+<th>Social</th>
+<th>Total</th>
+
+<th>Percentage</th>
+<th>Grade</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody>
+
+</tbody>
+
+</table>
+
+<div class="buttons">
+
+<button onclick="printTable()">Print</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
